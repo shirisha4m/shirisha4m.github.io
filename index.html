@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Shirisha M portfolio</title>
+<meta name="claude:search" content="A personal data portfolio site. It shows three projects on billing data quality, EDI invoice matching and retrieval for language models, followed by work experience, skills and contact links. Sky blue and white, with a drawing of three mismatched trading documents.">
+<meta name="description" content="Data analyst in Glasgow working with SQL, Python and Power BI on billing, payment and invoice data.">
+<meta property="og:title" content="Shirisha M, data analyst">
+<meta property="og:description" content="Projects on billing data quality, EDI invoice matching and retrieval for language models.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1726);--ink:light-dark(#10223a,#eaf3fb);--soft:light-dark(#4a5a70,#a9bccf);--line:light-dark(#d5dee8,#26394f);--sky:light-dark(#4fb3e8,#12486b);--mark:#ff7a1a;--mute:light-dark(#9fb0c2,#5d738b);--link:light-dark(#0a5f94,#7cc9f2)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:Outfit,Inter,system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}
+h2{font-size:clamp(28px,3.4vw,38px)}
+h3{font-size:22px}
+p{margin:0;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.sky{background:var(--sky)}
+.sky a{color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;padding-bottom:clamp(28px,5vw,64px)}
+nav a{color:var(--ink);text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline}
+nav b{font:600 20px Outfit,Inter,sans-serif;margin-right:auto}
+.hero{padding-top:14px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.top p{font-size:18px;margin:20px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.sky .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:8px;border:2px solid var(--ink);text-decoration:none;font-weight:600}
+.sky .btn.main{background:var(--ink);color:var(--bg)}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:Inter,sans-serif;fill:#10223a}
+.job{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);padding:clamp(32px,4vw,52px) 0;border-top:1px solid var(--line)}
+.job:first-of-type{margin-top:36px}
+.job p{margin-top:12px}
+.job .lim{color:var(--soft);font-size:15px}
+.job .go{font-weight:600}
+figure{margin:0}
+figcaption{font-weight:600;margin-bottom:14px}
+.bar{margin:0 0 16px}
+.bar div{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.bar b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:18px;border-radius:0 4px 4px 0;margin-top:5px;background:var(--mute)}
+.bar.on i{background:var(--mark)}
+figure small,.note{font-size:14px;color:var(--soft)}
+ol.flow{list-style:none;margin:0;padding:0}
+ol.flow li{border-left:4px solid var(--sky);padding:0 0 18px 18px}
+ol.flow li:last-child{border-color:var(--mark);padding-bottom:0}
+ol.flow span{display:block;color:var(--soft);font-size:15px}
+.role{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 32px;padding:24px 0;border-top:1px solid var(--line)}
+.role:first-of-type{margin-top:32px}
+.role time,.role>span{color:var(--soft)}
+.role p{margin-top:6px}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin-top:32px}
+.skills p{margin-top:8px}
+@media(max-width:860px){.top,.job{grid-template-columns:minmax(0,1fr)}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.role,.skills{grid-template-columns:minmax(0,1fr)}nav b{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band sky hero"><div class="in">
+<nav aria-label="Main"><b>Shirisha M</b><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="top">
+<div>
+<h1>I find what’s wrong in billing and invoice data</h1>
+<p>I’m a data analyst in Glasgow. I use SQL, Python and Power BI to check, reconcile and report on customer, billing and payment data. I have an MSc in Data Science from the University of Glasgow.</p>
+<div class="btns"><a class="btn main" href="#projects">See projects</a><a class="btn" href="https://www.linkedin.com/in/shirisha-m/">LinkedIn</a><a class="btn" href="https://github.com/shirisha4m">GitHub</a></div>
+</div>
+<svg viewBox="0 0 560 400" role="img" aria-label="Example: an order for 40 units and a shipment of 40 units beside an invoice that bills for 400">
+<g id="a" transform="rotate(-7 130 190)"><path d="M34 62h190v240H34z" fill="#10223a" opacity=".2" transform="translate(10 12)"/><path d="M34 62h190v240H34z" fill="#fff"/><text x="54" y="102" font-size="22" font-weight="600">Order</text><path d="M54 124h120M54 142h90M54 262h130M54 278h80" stroke="#c3d2e0" stroke-width="7"/><text x="54" y="220" font-size="54" font-weight="600">40</text></g>
+<g transform="rotate(3 270 190)"><path d="M176 44h190v240H176z" fill="#10223a" opacity=".2" transform="translate(10 12)"/><path d="M176 44h190v240H176z" fill="#fff"/><text x="196" y="84" font-size="22" font-weight="600">Shipment</text><path d="M196 106h120M196 124h90M196 244h130M196 260h80" stroke="#c3d2e0" stroke-width="7"/><text x="196" y="202" font-size="54" font-weight="600">40</text></g>
+<g transform="rotate(-3 420 230)"><path d="M318 92h206v262H318z" fill="#10223a" opacity=".25" transform="translate(10 12)"/><path d="M318 92h206v262H318z" fill="#fff"/><text x="340" y="134" font-size="22" font-weight="600">Invoice</text><path d="M340 156h130M340 174h96M340 312h140M340 328h84" stroke="#c3d2e0" stroke-width="7"/><path d="M334 202h140v74H334z" fill="#ff7a1a"/><text x="346" y="259" font-size="56" font-weight="600">400</text></g>
+</svg>
+</div></div></header>
+
+<main>
+<section class="band" id="projects"><div class="in">
+<h2>Projects</h2>
+<article class="job"><div>
+<h3>Billing data quality and reconciliation</h3>
+<p>A Python and SQL pipeline that finds errors in utility billing data, corrects the ones it can prove, and measures how much they distort collections reporting. It runs 14 checks, covering misread meters, duplicate bills and payments, wrong tariffs and CRM balances that don’t agree.</p>
+<p class="lim">All data is synthetic, with errors planted so that every result can be measured. Cleaned arrears are still too high, partly because some payments can’t be matched to a bill.</p>
+<p class="go"><a href="https://github.com/shirisha4m/billing-data-quality">Billing data quality on GitHub</a></p>
+</div><figure><figcaption>Cleaning cut the overstatement of arrears by 61%</figcaption>
+<div class="bar"><div><span>Raw data</span><b>£9,168 too high</b></div><i style="width:100%"></i></div>
+<div class="bar on"><div><span>After cleaning</span><b>£3,615 too high</b></div><i style="width:39.4%"></i></div>
+<small>One run: 1,500 accounts over 18 months. True arrears were £74,964.</small></figure></article>
+
+<article class="job"><div>
+<h3>EDI invoice matching</h3>
+<p>Reads raw X12 orders, shipment notices and invoices, compares every invoice line in SQL, and names the most likely cause of each mismatch. It also tests whether a machine learning model does better than the rules.</p>
+<p>The model was worse as a first check. It did help as a second look: in the 2% of passed lines it found most suspicious, 75% were real problems.</p>
+<p class="lim">All data is synthetic, so real files would be messier. The rules can’t see a mistake that is already in the order.</p>
+<p class="go"><a href="https://github.com/shirisha4m/edi-invoice-matching">EDI invoice matching on GitHub</a></p>
+</div><figure><figcaption>Rules caught more problems than the model</figcaption>
+<div class="bar on"><div><span>Matching rules</span><b>72% caught</b></div><i style="width:72%"></i></div>
+<div class="bar"><div><span>Isolation forest, same number of flags</span><b>51% caught</b></div><i style="width:50.8%"></i></div>
+<small>Mean of five test datasets, 20,852 invoice lines in total. 93% of the lines the rules flagged were real problems, against 65% for the model.</small></figure></article>
+
+<article class="job"><div>
+<h3>Retrieval for event forecasting</h3>
+<p>My MSc dissertation. It asks whether better search helps a language model forecast how one country will act towards another, comparing keyword search (BM25) with dense retrieval (DPR and SBERT) in front of GPT models.</p>
+<p>The result was mixed. On 50 queries, each main method led on a different measure, so the test doesn’t show that either is better.</p>
+<p class="lim">Exact matches with the recorded events were rare for both methods.</p>
+<p class="go"><a href="https://github.com/shirisha4m/RAG-based-summarization">Dissertation code on GitHub</a></p>
+</div><figure><figcaption>How it works</figcaption>
+<ol class="flow"><li><b>Ask</b><span>Two countries and a date</span></li><li><b>Retrieve</b><span>The 15 most relevant news articles</span></li><li><b>Generate</b><span>A summary and three predicted relations</span></li><li><b>Compare</b><span>Against the events that were recorded</span></li></ol></figure></article>
+<p class="note">I also built the manager charts for a <a href="https://github.com/NaCN-Azure/Team_M_15_Project">bike share app</a>, a university team project in Python.</p>
+</div></section>
+
+<section class="band" id="experience" style="padding-top:0"><div class="in">
+<h2>Experience</h2>
+<div class="role"><span>2025 to now</span><div><h3>Financial customer data consultant, Pastdue Credit Solutions</h3><p>I build Python pipelines that validate and reconcile customer, meter, billing and payment data, write SQL to trace gaps and discrepancies, and report collections in Power BI.</p></div></div>
+<div class="role"><span>2023 to 2024</span><div><h3>MSc Data Science, University of Glasgow</h3><p>Dissertation on retrieval and language models for event forecasting.</p></div></div>
+<div class="role"><span>2020 to 2023</span><div><h3>EDI and technical analyst, Schneider Electric</h3><p>I worked on EDI migrations into Oracle E-Business Suite, investigated failed transmissions and invoice mismatches, led the India EDI team and onboarded more than 60 suppliers and customers.</p></div></div>
+<div class="role"><span>2020</span><div><h3>Project intern, Samsung</h3><p>I built an Android app and a Python analysis that classified posture from typing patterns, using data from 384 people. The best model reached 85% accuracy.</p></div></div>
+</div></section>
+
+<section class="band" id="skills" style="padding-top:0"><div class="in">
+<h2>Skills</h2>
+<div class="skills">
+<div><h3>Analysis</h3><p>SQL, PL/SQL, Python, data validation, reconciliation</p></div>
+<div><h3>Reporting</h3><p>Power BI, Excel, collections and billing KPIs</p></div>
+<div><h3>Systems</h3><p>SAP CRM, Oracle E-Business Suite, ANSI X12, EDIFACT, AS2</p></div>
+<div><h3>Machine learning</h3><p>Classification, anomaly detection, retrieval with language models</p></div>
+</div></div></section>
+</main>
+
+<footer class="band sky" id="contact"><div class="in">
+<h2>Get in touch</h2>
+<p style="margin:14px 0 24px;font-size:18px">Message me on LinkedIn about data roles or any of these projects.</p>
+<div class="btns"><a class="btn main" href="https://www.linkedin.com/in/shirisha-m/">Message on LinkedIn</a><a class="btn" href="https://github.com/shirisha4m">See my GitHub</a></div>
+</div></footer>
+</body>
+</html>
